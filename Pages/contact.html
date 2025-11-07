@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiftLab Membership</title>
+    <link rel="stylesheet" href="../Style.css">
+</head>
+<body>
+    <header>
+        <h1>LiftLab</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="membership.html">Membership</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Membership Options</h2>
+        <p>Choose the plan that fits your fitness goals best. All memberships include full access to gym equipment, group classes, and personal training support.</p>
+
+        <ul>
+            <li><strong>Basic:</strong> Access to gym equipment, 1 group class per week.</li>
+            <li><strong>Standard:</strong> Unlimited gym access, 3 group classes per week, 1 personal training session per month.</li>
+            <li><strong>Premium:</strong> Unlimited gym access, unlimited group classes, 4 personal training sessions per month.</li>
+        </ul>
+
+        <h3>Sign Up Form</h3>
+        <form>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Your full name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required><br><br>
+
+            <label>Membership Type:</label><br>
+            <input type="radio" id="basic" name="membership" value="Basic" required>
+            <label for="basic">Basic</label><br>
+            <input type="radio" id="standard" name="membership" value="Standard">
+            <label for="standard">Standard</label><br>
+            <input type="radio" id="premium" name="membership" value="Premium">
+            <label for="premium">Premium</label><br><br>
+
+            <label>Additional Services:</label><br>
+            <input type="checkbox" id="nutrition" name="extras" value="Nutrition">
+            <label for="nutrition">Nutrition Coaching</label><br>
+            <input type="checkbox" id="personal" name="extras" value="Extra Personal Training">
+            <label for="personal">Extra Personal Training</label><br><br>
+
+            <label for="message">Message / Questions:</label><br>
+            <textarea id="message" name="message" rows="4" placeholder="Any questions or info you'd like to add"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 LiftLab | <a href="../rapport.html">View Report</a></p>
+    </footer>
+</body>
+</html>
