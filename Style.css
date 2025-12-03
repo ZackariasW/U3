@@ -44,6 +44,49 @@ nav a:hover {
     gap: 1rem;
   }
 
+  .local-nav {
+    display: flex;
+    gap: 0.7rem;
+    margin: 1.5rem 0;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid #ddd;
+}
+
+.local-nav a {
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: 1px solid #e63946;
+    background-color: #fff;
+    color: #e63946;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.local-nav a:hover {
+    background-color: #e63946;
+    color: #fff;
+}
+
+.local-nav a.active {
+    background-color: #e63946;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .local-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        border-bottom: 0;
+    }
+
+    .local-nav a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
 main {
     max-width: 700px;
     margin: auto;
